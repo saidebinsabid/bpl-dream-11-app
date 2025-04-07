@@ -1,0 +1,143 @@
+[
+    {
+      "id": 1,
+      "name": "Virat Kohli",
+      "country": "India",
+      "image": "https://i.ibb.co.com/7M18GzX/Screenshot-2025-04-07-003533.png",
+      "role": "Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm medium",
+      "bidding_price": "2.0 Cr"
+    },
+    {
+      "id": 2,
+      "name": "Joe Root",
+      "country": "England",
+      "image": "https://i.ibb.co.com/qLksvz9D/Screenshot-2025-04-07-000201.png",
+      "role": "Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm offbreak",
+      "bidding_price": "1.8 Cr"
+    },
+    {
+      "id": 3,
+      "name": "Kane Williamson",
+      "country": "New Zealand",
+      "image": "https://i.ibb.co.com/d0sMK6X3/Screenshot-2025-04-07-000245.png",
+      "role": "Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm offbreak",
+      "bidding_price": "1.9 Cr"
+    },
+    {
+      "id": 4,
+      "name": "Steve Smith",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/nMcPyn3W/Screenshot-2025-04-07-000345.png",
+      "role": "Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm legbreak",
+      "bidding_price": "2.1 Cr"
+    },
+    {
+      "id": 6,
+      "name": "Ben Stokes",
+      "country": "England",
+      "image": "https://i.ibb.co.com/Zzwxvygz/Screenshot-2025-04-07-000705.png",
+      "role": "All-rounder",
+      "batting_type": "Left-hand bat",
+      "bowling_type": "Right-arm fast-medium",
+      "bidding_price": "2.3 Cr"
+    },
+    {
+      "id": 7,
+      "name": "Shakib Al Hasan",
+      "country": "Bangladesh",
+      "image": "https://i.ibb.co.com/JjCbh7WJ/Screenshot-2025-04-07-000915.png",
+      "role": "All-rounder",
+      "batting_type": "Left-hand bat",
+      "bowling_type": "Slow left-arm orthodox",
+      "bidding_price": "1.7 Cr"
+    },
+    {
+      "id": 8,
+      "name": "Jasprit Bumrah",
+      "country": "India",
+      "image": "https://i.ibb.co.com/pTgq33R/Screenshot-2025-04-07-001255.png",
+      "role": "Bowler",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm fast",
+      "bidding_price": "2.2 Cr"
+    },
+    {
+      "id": 9,
+      "name": "David Warner",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/60HkRhJ5/Screenshot-2025-04-07-001329.png",
+      "role": "Batsman",
+      "batting_type": "Left-hand bat",
+      "bowling_type": "Right-arm legbreak",
+      "bidding_price": "1.6 Cr"
+    },
+    {
+      "id": 10,
+      "name": "Trent Boult",
+      "country": "New Zealand",
+      "image": "https://i.ibb.co.com/4gtq8pxP/Screenshot-2025-04-07-001409.png",
+      "role": "Bowler",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Left-arm fast-medium",
+      "bidding_price": "1.9 Cr"
+    },
+    {
+      "id": 11,
+      "name": "Quinton de Kock",
+      "country": "South Africa",
+      "image": "https://i.ibb.co.com/TB6Wn4xK/Screenshot-2025-04-07-001443.png",
+      "role": "Wicketkeeper",
+      "batting_type": "Left-hand bat",
+      "bowling_type": "None",
+      "bidding_price": "1.8 Cr"
+    },
+    {
+      "id": 12,
+      "name": "Babar Azam",
+      "country": "Pakistan",
+      "image": "https://i.ibb.co.com/Zp9FFfhS/Screenshot-2025-04-07-001536.png",
+      "role": "Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm offbreak",
+      "bidding_price": "2.0 Cr"
+    },
+    {
+      "id": 13,
+      "name": "Mohammed Nabi",
+      "country": "Afghanistan",
+      "image": "https://i.ibb.co.com/3y2k7nH9/Screenshot-2025-04-07-231950.png",
+      "role": "All-rounder",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "Right-arm offbreak",
+      "bidding_price": "1.4 Cr"
+    },
+    {
+      "id": 14,
+      "name": "Shaheen Afridi",
+      "country": "Pakistan",
+      "image": "https://i.ibb.co.com/6JV2S5gV/Screenshot-2025-04-07-232012.png",
+      "role": "Bowler",
+      "batting_type": "Left-hand bat",
+      "bowling_type": "Left-arm fast",
+      "bidding_price": "1.6 Cr"
+    },
+    {
+      "id": 15,
+      "name": "KL Rahul",
+      "country": "India",
+      "image": "https://i.ibb.co.com/k2QMG3nM/Screenshot-2025-04-06-235425.png",
+      "role": "Wicketkeeper-Batsman",
+      "batting_type": "Right-hand bat",
+      "bowling_type": "None",
+      "bidding_price": "1.7 Cr"
+    }
+  ]
+  
